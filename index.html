@@ -18,13 +18,116 @@
   <a class="skip" href="#rsvp">Skip to RSVP</a>
 
   <header class="hero" aria-label="Invitation">
-    <div class="hero__inner">
-      <img
-        class="hero__invitation"
-        src="assets/invitation.png"
-        alt="Invitation: A family Heirloom is on the way. Please join us for a baby shower honoring Jesse Zacharin. Saturday, July 25, 2026, 2:30 to 5:30 PM at Hollywood Women's Club, 501 North 14th Avenue, Hollywood, Florida. Picnic chic encouraged, gingham and florals welcome. Kindly RSVP by July 8th."
-      />
-    </div>
+    <article class="invite">
+      <!-- Top ornament: tomato cluster flanked by leafy vines -->
+      <svg class="invite__ornament invite__ornament--top" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <!-- left vine -->
+        <g stroke="#6f7d52" stroke-width="1.1" fill="none" stroke-linecap="round">
+          <path d="M28,42 Q55,36 82,40" />
+        </g>
+        <g fill="#7a8a5f" stroke="none">
+          <ellipse cx="45" cy="38" rx="4.5" ry="2.2" transform="rotate(-18 45 38)"/>
+          <ellipse cx="60" cy="36" rx="4" ry="1.9" transform="rotate(-25 60 36)"/>
+          <ellipse cx="74" cy="38" rx="3.5" ry="1.7" transform="rotate(-12 74 38)"/>
+        </g>
+        <!-- tiny gold flower on left vine -->
+        <g fill="#c9a647" opacity="0.9">
+          <circle cx="38" cy="45" r="0.9"/>
+          <circle cx="36" cy="46.5" r="0.9"/>
+          <circle cx="40" cy="46.5" r="0.9"/>
+          <circle cx="38" cy="48" r="0.9"/>
+        </g>
+        <!-- right vine, mirrored -->
+        <g transform="translate(200,0) scale(-1,1)" stroke="#6f7d52" stroke-width="1.1" fill="none" stroke-linecap="round">
+          <path d="M28,42 Q55,36 82,40" />
+        </g>
+        <g transform="translate(200,0) scale(-1,1)" fill="#7a8a5f" stroke="none">
+          <ellipse cx="45" cy="38" rx="4.5" ry="2.2" transform="rotate(-18 45 38)"/>
+          <ellipse cx="60" cy="36" rx="4" ry="1.9" transform="rotate(-25 60 36)"/>
+          <ellipse cx="74" cy="38" rx="3.5" ry="1.7" transform="rotate(-12 74 38)"/>
+        </g>
+        <g transform="translate(200,0) scale(-1,1)" fill="#c9a647" opacity="0.9">
+          <circle cx="38" cy="45" r="0.9"/>
+          <circle cx="36" cy="46.5" r="0.9"/>
+          <circle cx="40" cy="46.5" r="0.9"/>
+          <circle cx="38" cy="48" r="0.9"/>
+        </g>
+        <!-- central tomato cluster -->
+        <g transform="translate(100,36)">
+          <!-- stems -->
+          <path d="M-9,-7 Q-10,-13 -7,-17 M0,-10 Q-1,-17 1,-21 M9,-7 Q10,-13 7,-17"
+                stroke="#6f7d52" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+          <!-- tomato top leaves -->
+          <path d="M-7,-17 L-10,-19 M-7,-17 L-4,-19 M1,-21 L-2,-23 M1,-21 L4,-23 M7,-17 L4,-19 M7,-17 L10,-19"
+                stroke="#6f7d52" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+          <!-- tomatoes -->
+          <circle cx="-9" cy="0" r="7.5" fill="#b73529"/>
+          <circle cx="0" cy="-3" r="8.5" fill="#c8362b"/>
+          <circle cx="9" cy="0" r="7.5" fill="#b73529"/>
+          <!-- highlights -->
+          <circle cx="-12" cy="-3" r="1.6" fill="#e36658" opacity="0.7"/>
+          <circle cx="-3" cy="-6" r="2" fill="#e36658" opacity="0.7"/>
+          <circle cx="6" cy="-3" r="1.6" fill="#e36658" opacity="0.7"/>
+        </g>
+      </svg>
+
+      <p class="invite__intro"><span class="invite__rule"></span>join us as we gather to celebrate<span class="invite__rule"></span></p>
+      <p class="invite__phrase">a family</p>
+      <h1 class="invite__title">Heirloom</h1>
+      <p class="invite__phrase">is on the way</p>
+
+      <p class="invite__sub invite__sub--small">ripening on the vine · arriving soon</p>
+      <p class="invite__sub invite__sub--small">please join us for a baby shower</p>
+
+      <div class="invite__divider" aria-hidden="true">
+        <svg viewBox="0 0 220 16" xmlns="http://www.w3.org/2000/svg">
+          <line x1="20" y1="8" x2="95" y2="8" stroke="#b73529" stroke-width="0.7"/>
+          <line x1="125" y1="8" x2="200" y2="8" stroke="#b73529" stroke-width="0.7"/>
+          <circle cx="110" cy="8" r="3" fill="#b73529"/>
+          <path d="M107 5.5 Q110 3.5 113 5.5" stroke="#6f7d52" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <p class="invite__honoring">HONORING</p>
+      <h2 class="invite__name">Jesse Zacharin</h2>
+      <p class="invite__sub invite__sub--accent">&amp; her sweet little vine</p>
+
+      <div class="invite__date">
+        <span class="invite__weekday">Saturday</span>
+        <div class="invite__date-center">
+          <span class="invite__month">JULY</span>
+          <span class="invite__day">25</span>
+          <span class="invite__year">TWENTY TWENTY-SIX</span>
+        </div>
+        <span class="invite__time">2:30 – 5:30 PM</span>
+      </div>
+
+      <p class="invite__venue">Hollywood Women's Club</p>
+      <p class="invite__sub">501 North 14th Avenue · Hollywood, FL</p>
+
+      <p class="invite__sub invite__sub--italic">picnic chic encouraged · gingham &amp; florals welcome</p>
+      <p class="invite__rsvp">KINDLY RSVP BY JULY 8<sup>TH</sup></p>
+
+      <!-- Bottom ornament: small vine with central tomato -->
+      <svg class="invite__ornament invite__ornament--bottom" viewBox="0 0 200 30" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <g stroke="#6f7d52" stroke-width="1" fill="none" stroke-linecap="round">
+          <path d="M40,18 Q65,12 90,16"/>
+        </g>
+        <g fill="#7a8a5f" stroke="none">
+          <ellipse cx="55" cy="14" rx="4" ry="1.8" transform="rotate(-15 55 14)"/>
+          <ellipse cx="72" cy="14" rx="3.5" ry="1.6" transform="rotate(-10 72 14)"/>
+        </g>
+        <g transform="translate(200,0) scale(-1,1)" stroke="#6f7d52" stroke-width="1" fill="none" stroke-linecap="round">
+          <path d="M40,18 Q65,12 90,16"/>
+        </g>
+        <g transform="translate(200,0) scale(-1,1)" fill="#7a8a5f" stroke="none">
+          <ellipse cx="55" cy="14" rx="4" ry="1.8" transform="rotate(-15 55 14)"/>
+          <ellipse cx="72" cy="14" rx="3.5" ry="1.6" transform="rotate(-10 72 14)"/>
+        </g>
+        <circle cx="100" cy="17" r="4" fill="#b73529"/>
+        <path d="M97 13 L100 10 L103 13" stroke="#6f7d52" stroke-width="1" fill="none" stroke-linecap="round"/>
+      </svg>
+    </article>
   </header>
 
   <main>
